@@ -2,10 +2,10 @@ Welcome to the App-atSistemas wiki!
 
 # Libro
 
-## Crear un libro
+### Crear un libro
 
-### Ruta: /book
-### JSON: Ejemplo:
+**Ruta:** /book
+**JSON:** Ejemplo:
 
  {
     "isbn": "978-84-350-0895-2",
@@ -13,20 +13,20 @@ Welcome to the App-atSistemas wiki!
     "author": "J.D Salinger"
   }
 
-## Borrar un libro
+### Borrar un libro
 
-### Ruta: /book
-### JSON:
+**Ruta:** /book
+**JSON:**
 
-## Buscar un libro
+### Buscar un libro
 
-### Ruta: /book?title={título}&isbn={isbn}&page={número}&size={número <= 10}
-### Ruta ejemplo: /book?title=guard&isbn=978&page=0&size=3
+**Ruta:** /book?title={título}&isbn={isbn}&page={número}&size={número <= 10}
+**Ruta ejemplo:** /book?title=guard&isbn=978&page=0&size=3
 
-## Modificar un libro
+### Modificar un libro
 
-### Ruta:
-### JSON:
+**Ruta:** /book
+**JSON:**
 
 # Usuario
 
