@@ -4,15 +4,15 @@ Welcome to the App-atSistemas wiki!
 
 ### Crear un libro
 
-**Ruta:** /book
+* **Ruta:** /book
 
-**JSON:** Ejemplo:
+* **JSON:** Ejemplo:
 
- {
-    "isbn": "978-84-350-0895-2",
-    "title": "El guardián entre el centeno",
-    "author": "J.D Salinger"
-  }
+*  {
+*     "isbn": "978-84-350-0895-2",
+*     "title": "El guardián entre el centeno",
+*     "author": "J.D Salinger"
+*   }
 
 ### Borrar un libro
 
