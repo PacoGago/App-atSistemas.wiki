@@ -5,6 +5,7 @@ Welcome to the App-atSistemas wiki!
 ### Crear un libro
 
 **Ruta:** /book
+
 **JSON:** Ejemplo:
 
  {
